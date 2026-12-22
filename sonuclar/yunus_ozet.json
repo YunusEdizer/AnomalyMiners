@@ -1,0 +1,133 @@
+{
+  "tohum": 42,
+  "l1_gucu_C": 0.1,
+  "l1_denenen_C_degerleri": [
+    {
+      "C": 0.003,
+      "secilen_sayi": 21,
+      "pr_auc_ort": 0.7416972311561294,
+      "pr_auc_ss": 0.23424075017690696
+    },
+    {
+      "C": 0.01,
+      "secilen_sayi": 26,
+      "pr_auc_ort": 0.8397862708285014,
+      "pr_auc_ss": 0.036956884071104514
+    },
+    {
+      "C": 0.03,
+      "secilen_sayi": 32,
+      "pr_auc_ort": 0.8397710140058768,
+      "pr_auc_ss": 0.03799712743883424
+    },
+    {
+      "C": 0.1,
+      "secilen_sayi": 34,
+      "pr_auc_ort": 0.8398410847995599,
+      "pr_auc_ss": 0.03771803010280875
+    },
+    {
+      "C": 0.3,
+      "secilen_sayi": 35,
+      "pr_auc_ort": 0.8397720949264789,
+      "pr_auc_ss": 0.03759158071908975
+    },
+    {
+      "C": 1.0,
+      "secilen_sayi": 36,
+      "pr_auc_ort": 0.8396826908404131,
+      "pr_auc_ss": 0.038109388262463934
+    }
+  ],
+  "l1_secilen_oznitelikler": [
+    "volt",
+    "rotate",
+    "vibration",
+    "volt_ort_3s",
+    "volt_ss_3s",
+    "volt_ort_24s",
+    "volt_ss_24s",
+    "rotate_ort_3s",
+    "rotate_ss_3s",
+    "rotate_ort_24s",
+    "rotate_ss_24s",
+    "pressure_ort_3s",
+    "pressure_ss_3s",
+    "pressure_ort_24s",
+    "pressure_ss_24s",
+    "vibration_ort_3s",
+    "vibration_ss_3s",
+    "vibration_ort_24s",
+    "vibration_ss_24s",
+    "comp1_gun",
+    "comp2_gun",
+    "comp3_gun",
+    "comp4_gun",
+    "age",
+    "saat",
+    "haftanin_gunu",
+    "error1_24s",
+    "error2_24s",
+    "error3_24s",
+    "error4_24s",
+    "error5_24s",
+    "model_model1",
+    "model_model3",
+    "model_model4"
+  ],
+  "l1_secilen_sayi": 34,
+  "l1_kat_kararliligi": {
+    "volt": 5,
+    "rotate_ss_3s": 5,
+    "volt_ort_24s": 5,
+    "volt_ort_3s": 5,
+    "model_model1": 5,
+    "error3_24s": 5,
+    "error4_24s": 5,
+    "rotate_ort_3s": 5,
+    "rotate_ort_24s": 5,
+    "pressure_ort_24s": 5,
+    "pressure_ss_3s": 5,
+    "pressure_ort_3s": 5,
+    "vibration_ort_3s": 5,
+    "vibration_ort_24s": 5,
+    "vibration_ss_24s": 5,
+    "pressure_ss_24s": 5,
+    "comp4_gun": 5,
+    "comp3_gun": 5,
+    "comp2_gun": 5,
+    "comp1_gun": 5,
+    "model_model4": 5,
+    "model_model3": 5,
+    "error1_24s": 5,
+    "error5_24s": 5,
+    "age": 5,
+    "saat": 5,
+    "error2_24s": 5,
+    "vibration": 4,
+    "haftanin_gunu": 4,
+    "vibration_ss_3s": 4,
+    "rotate_ss_24s": 4,
+    "volt_ss_24s": 4,
+    "pressure": 3,
+    "rotate": 3,
+    "volt_ss_3s": 3,
+    "model_model2": 0
+  },
+  "en_iyi_parametreler": {
+    "lojistik regresyon / tümü": "C=0.1",
+    "lojistik regresyon / L1": "C=0.1",
+    "karar ağacı / tümü": "max_depth=8, min_samples_leaf=20",
+    "karar ağacı / L1": "max_depth=8, min_samples_leaf=100",
+    "rastgele orman / tümü": "max_depth=16, min_samples_leaf=10",
+    "rastgele orman / L1": "max_depth=16, min_samples_leaf=10",
+    "gradyan artırma / tümü": "learning_rate=0.1, max_leaf_nodes=63",
+    "gradyan artırma / L1": "learning_rate=0.1, max_leaf_nodes=63"
+  },
+  "son_model": {
+    "model": "rastgele orman",
+    "oznitelik_kumesi": "L1",
+    "oznitelik_sayisi": 34,
+    "esik": 0.5266088145911813
+  }
+}
