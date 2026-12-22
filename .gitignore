@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Veri seti: Kaggle'dan indirilir, depoya eklenmez (bkz. README)
+data/
