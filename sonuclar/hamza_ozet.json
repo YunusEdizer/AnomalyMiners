@@ -1,0 +1,189 @@
+{
+  "son_model": {
+    "model": "AdaBoost",
+    "oznitelik_kumesi": "tümü",
+    "parametreler": {
+      "model__learning_rate": 1.0,
+      "model__n_estimators": 100
+    },
+    "karar_esigi": 0.5168453401451516,
+    "secilen_oznitelikler": [
+      "volt",
+      "rotate",
+      "pressure",
+      "vibration",
+      "volt_ort_3s",
+      "volt_ss_3s",
+      "volt_ort_24s",
+      "volt_ss_24s",
+      "rotate_ort_3s",
+      "rotate_ss_3s",
+      "rotate_ort_24s",
+      "rotate_ss_24s",
+      "pressure_ort_3s",
+      "pressure_ss_3s",
+      "pressure_ort_24s",
+      "pressure_ss_24s",
+      "vibration_ort_3s",
+      "vibration_ss_3s",
+      "vibration_ort_24s",
+      "vibration_ss_24s",
+      "comp1_gun",
+      "comp2_gun",
+      "comp3_gun",
+      "comp4_gun",
+      "age",
+      "saat",
+      "haftanin_gunu",
+      "error1_24s",
+      "error2_24s",
+      "error3_24s",
+      "error4_24s",
+      "error5_24s",
+      "model_model1",
+      "model_model2",
+      "model_model3",
+      "model_model4"
+    ],
+    "oznitelik_sayisi": 36
+  },
+  "karsilikli_bilgi_alt_kumeleri": {
+    "karar ağacı": {
+      "k": 20,
+      "oznitelikler": [
+        "rotate",
+        "pressure",
+        "vibration",
+        "volt_ort_3s",
+        "volt_ort_24s",
+        "rotate_ort_3s",
+        "rotate_ort_24s",
+        "pressure_ort_3s",
+        "pressure_ort_24s",
+        "vibration_ort_3s",
+        "vibration_ort_24s",
+        "comp1_gun",
+        "comp2_gun",
+        "comp3_gun",
+        "comp4_gun",
+        "error1_24s",
+        "error2_24s",
+        "error3_24s",
+        "error4_24s",
+        "error5_24s"
+      ]
+    },
+    "naive Bayes": {
+      "k": 20,
+      "oznitelikler": [
+        "rotate",
+        "pressure",
+        "vibration",
+        "volt_ort_3s",
+        "volt_ort_24s",
+        "rotate_ort_3s",
+        "rotate_ort_24s",
+        "pressure_ort_3s",
+        "pressure_ort_24s",
+        "vibration_ort_3s",
+        "vibration_ort_24s",
+        "comp1_gun",
+        "comp2_gun",
+        "comp3_gun",
+        "comp4_gun",
+        "error1_24s",
+        "error2_24s",
+        "error3_24s",
+        "error4_24s",
+        "error5_24s"
+      ]
+    },
+    "extra trees": {
+      "k": 20,
+      "oznitelikler": [
+        "rotate",
+        "pressure",
+        "vibration",
+        "volt_ort_3s",
+        "volt_ort_24s",
+        "rotate_ort_3s",
+        "rotate_ort_24s",
+        "pressure_ort_3s",
+        "pressure_ort_24s",
+        "vibration_ort_3s",
+        "vibration_ort_24s",
+        "comp1_gun",
+        "comp2_gun",
+        "comp3_gun",
+        "comp4_gun",
+        "error1_24s",
+        "error2_24s",
+        "error3_24s",
+        "error4_24s",
+        "error5_24s"
+      ]
+    },
+    "AdaBoost": {
+      "k": 20,
+      "oznitelikler": [
+        "rotate",
+        "pressure",
+        "vibration",
+        "volt_ort_3s",
+        "volt_ort_24s",
+        "rotate_ort_3s",
+        "rotate_ort_24s",
+        "pressure_ort_3s",
+        "pressure_ort_24s",
+        "vibration_ort_3s",
+        "vibration_ort_24s",
+        "comp1_gun",
+        "comp2_gun",
+        "comp3_gun",
+        "comp4_gun",
+        "error1_24s",
+        "error2_24s",
+        "error3_24s",
+        "error4_24s",
+        "error5_24s"
+      ]
+    }
+  },
+  "en_iyi_parametreler": {
+    "karar ağacı | tümü": {
+      "model__max_depth": 8,
+      "model__min_samples_leaf": 50
+    },
+    "karar ağacı | karşılıklı bilgi": {
+      "secim__k": 20,
+      "model__min_samples_leaf": 10,
+      "model__max_depth": 8
+    },
+    "naive Bayes | tümü": {
+      "model__var_smoothing": 0.001
+    },
+    "naive Bayes | karşılıklı bilgi": {
+      "model__var_smoothing": 0.001,
+      "secim__k": 20
+    },
+    "extra trees | tümü": {
+      "model__max_depth": 16,
+      "model__min_samples_leaf": 5
+    },
+    "extra trees | karşılıklı bilgi": {
+      "secim__k": 20,
+      "model__min_samples_leaf": 5,
+      "model__max_depth": 16
+    },
+    "AdaBoost | tümü": {
+      "model__learning_rate": 1.0,
+      "model__n_estimators": 100
+    },
+    "AdaBoost | karşılıklı bilgi": {
+      "secim__k": 20,
+      "model__n_estimators": 50,
+      "model__learning_rate": 0.5
+    }
+  },
+  "tohum": 42
+}
