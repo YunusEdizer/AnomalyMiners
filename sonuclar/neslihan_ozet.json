@@ -1,0 +1,114 @@
+{
+  "son_model": {
+    "model": "Bagging (karar ağacı)",
+    "oznitelik_kumesi": "tümü",
+    "esik": 0.851109510047603
+  },
+  "tum_egitim_pca": {
+    "n90_bilesen": 22,
+    "n95_bilesen": 25,
+    "ilk8_kumulatif_varyans": 0.4751387082699002,
+    "ilk12_kumulatif_varyans": 0.6252154665198519
+  },
+  "modeller": [
+    {
+      "model": "Lojistik regresyon",
+      "oznitelik_kumesi": "tümü",
+      "oznitelik_sayisi": 36,
+      "en_iyi_parametreler": {
+        "model__C": 0.1
+      }
+    },
+    {
+      "model": "Lojistik regresyon",
+      "oznitelik_kumesi": "PCA",
+      "oznitelik_sayisi": 25,
+      "en_iyi_parametreler": {
+        "model__C": 10,
+        "secim__n_components": 0.95
+      },
+      "bilesen_sayisi": 25,
+      "aciklanan_varyans": 0.9549978819037406
+    },
+    {
+      "model": "k-NN",
+      "oznitelik_kumesi": "tümü",
+      "oznitelik_sayisi": 36,
+      "en_iyi_parametreler": {
+        "model__n_neighbors": 45,
+        "model__weights": "distance"
+      }
+    },
+    {
+      "model": "k-NN",
+      "oznitelik_kumesi": "PCA",
+      "oznitelik_sayisi": 12,
+      "en_iyi_parametreler": {
+        "secim__n_components": 12,
+        "model__weights": "distance",
+        "model__n_neighbors": 45
+      },
+      "bilesen_sayisi": 12,
+      "aciklanan_varyans": 0.6483748631229733
+    },
+    {
+      "model": "Bagging (karar ağacı)",
+      "oznitelik_kumesi": "tümü",
+      "oznitelik_sayisi": 36,
+      "en_iyi_parametreler": {
+        "model__max_samples": 0.3,
+        "model__n_estimators": 50
+      }
+    },
+    {
+      "model": "Bagging (karar ağacı)",
+      "oznitelik_kumesi": "PCA",
+      "oznitelik_sayisi": 25,
+      "en_iyi_parametreler": {
+        "secim__n_components": 0.95,
+        "model__n_estimators": 50,
+        "model__max_samples": 0.3
+      },
+      "bilesen_sayisi": 25,
+      "aciklanan_varyans": 0.9549978819037406
+    },
+    {
+      "model": "Voting (LR + karar ağacı + k-NN)",
+      "oznitelik_kumesi": "tümü",
+      "oznitelik_sayisi": 36,
+      "en_iyi_parametreler": {
+        "lr": {
+          "C": 0.1
+        },
+        "knn": {
+          "n_neighbors": 45,
+          "weights": "distance"
+        },
+        "dt": {
+          "max_depth": 6,
+          "min_samples_leaf": 50
+        }
+      }
+    },
+    {
+      "model": "Voting (LR + karar ağacı + k-NN)",
+      "oznitelik_kumesi": "PCA",
+      "oznitelik_sayisi": 25,
+      "en_iyi_parametreler": {
+        "lr": {
+          "C": 10
+        },
+        "knn": {
+          "n_neighbors": 45,
+          "weights": "distance"
+        },
+        "dt": {
+          "max_depth": 6,
+          "min_samples_leaf": 50
+        }
+      },
+      "bilesen_sayisi": 25,
+      "aciklanan_varyans": 0.9549978819037406
+    }
+  ]
+}
