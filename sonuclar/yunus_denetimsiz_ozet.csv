@@ -1,0 +1,14 @@
+analiz,ölçü,değer
+k-means,silüet (k=2) / yapısız veri ortalaması,0.144 / 0.067
+k-means,ARI: %80 örnek / hiyerarşik,0.95 / 0.67
+k-means,"30 günde makine başına arıza farkı, eğitim (p)",0.329 (0.0001)
+k-means,"30 günde makine başına arıza farkı, test (p)",0.152 (0.0377)
+Apriori,error1 → comp1: güven / lift / ters güven,0.187 / 35.7 / 1.000
+Apriori,error2 + error3 → comp2: güven / lift / ters güven,0.953 / 140.4 / 1.000
+Apriori,error4 → comp3: güven / lift / ters güven,0.191 / 52.4 / 1.000
+Apriori,error5 → comp4: güven / lift / ters güven,0.496 / 99.6 / 1.000
+Anomali,"Isolation Forest, yalnız sensör + pencere: ÇD PR-AUC",0.138 ± 0.017
+Anomali,"LOF, yalnız sensör + pencere: ÇD PR-AUC",0.033 ± 0.010
+Anomali,"Isolation Forest, tümü: ÇD PR-AUC",0.651 ± 0.017
+Anomali,"LOF, tümü: ÇD PR-AUC",0.037 ± 0.009
+Anomali,"Isolation Forest, tümü: test PR-AUC",0.657

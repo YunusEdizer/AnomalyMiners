@@ -8,3 +8,4 @@ notebook==7.7.0
 ipykernel==7.4.0
 pytest==9.0.3
 imbalanced-learn==0.14.2
+mlxtend==0.23.4

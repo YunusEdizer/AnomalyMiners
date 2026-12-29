@@ -52,7 +52,7 @@ Komutlar Windows içindir; Linux/macOS'ta etkinleştirme komutu `source .venv/bi
 
    Not defterlerinden `src.veri_hazirlama.islenmis_veriyi_yukle()` ile tablo yüklenebilir; parquet dosyası yoksa önce üretilir.
 
-2. Not defterleri. Hepsi depo kökünden çalışır (`jupyter notebook` komutunu depo kökünde verin). İlk üçü veriyi tanıtır, sonraki üçü modelleri kurar; modelleme defterleri birbirinden bağımsızdır ve herhangi bir sırayla çalıştırılabilir. Son satırdaki ek deney defteri, 4. defterin `sonuclar/` altına yazdığı parametreleri ve tabloyu okuduğu için ondan sonra çalıştırılır.
+2. Not defterleri. Hepsi depo kökünden çalışır (`jupyter notebook` komutunu depo kökünde verin). İlk üçü veriyi tanıtır, sonraki üçü modelleri kurar; modelleme defterleri birbirinden bağımsızdır ve herhangi bir sırayla çalıştırılabilir. 7. satırdaki ek deney defteri, 4. defterin `sonuclar/` altına yazdığı parametreleri ve tabloyu okuduğu için ondan sonra çalıştırılır. Son satırdaki denetimsiz analiz defteri de 4. ve 7. defterlerin tablolarını okur; ikisinden sonra çalıştırılır.
 
    | Sıra | Not defteri | İçerik |
    |---|---|---|
@@ -63,6 +63,7 @@ Komutlar Windows içindir; Linux/macOS'ta etkinleştirme komutu `source .venv/bi
    | 5 | `HamzaHakverir_23040301096_AnomalyMiners_FET445_2.ipynb` | Filtre seçimi (karşılıklı bilgi); karar ağacı, naive Bayes, extra trees, AdaBoost |
    | 6 | `NeslihanUsta_23040301048_AnomalyMiners_FET445_2.ipynb` | PCA; k-NN, lojistik regresyon, bagging, voting |
    | 7 | `YunusEmreEdizer_23040301042_AnomalyMiners_FET445_3.ipynb` | Ek deney: skorun kaynağı (ham kayıtların zamanlaması, veri başlangıcının etkisi, öznitelik grubu çıkarma); 4. defterden sonra çalışır, onun çıktısını okur |
+   | 8 | `YunusEmreEdizer_23040301042_AnomalyMiners_FET445_4.ipynb` | Ek denetimsiz analizler: k-means ile makine grupları, Apriori ile hata → arıza kuralları, Isolation Forest ve LOF ile etiketsiz anomali tespiti; 4. ve 7. defterlerden sonra çalışır, onların çıktısını okur |
 
    Defterler tabloları ve şekilleri `sonuclar/` klasörüne yazar (karşılaştırma tabloları CSV, şekiller `sonuclar/sekiller/` altında PNG).
 
@@ -89,6 +90,7 @@ AnomalyMiners/
     test_protokol.py         değerlendirme protokolü testleri
   <AdSoyad>_<No>_AnomalyMiners_FET445_<N>.ipynb   not defterleri (üye başına iki tane)
   YunusEmreEdizer_23040301042_AnomalyMiners_FET445_3.ipynb   ek deney defteri (skorun kaynağı)
+  YunusEmreEdizer_23040301042_AnomalyMiners_FET445_4.ipynb   ek denetimsiz analiz defteri (kümeleme, birliktelik kuralları, anomali tespiti)
   sonuclar/                  defterlerin yazdığı tablolar ve şekiller
   rapor/
     AnomalyMiners_FET445_ProjectReport.docx       raporun Word kaynağı
