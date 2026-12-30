@@ -14,7 +14,7 @@ Hangi makineler önümüzdeki 24 saat içinde arıza yapacak? Sorunu, her makine
 
 ## Sunum videosu
 
-YouTube: https://youtu.be/Ml_0wx2SjPY (aynı video depo kökünde `YunusEmreEdizer_23040301042_AnomalyMiners_FET445_Presentation.mp4` adıyla bulunur).
+YouTube: https://youtu.be/Ml_0wx2SjPY (aynı video depo kökünde `YunusEmreEdizer_23040301042_AnomalyMiners_FET445_Presentation.mp4` adıyla bulunur). Slaytlar: `YunusEmreEdizer_23040301042_AnomalyMiners_FET445_Presentation.pptx`.
 
 ## Veri seti
 
@@ -100,6 +100,7 @@ AnomalyMiners/
     AnomalyMiners_FET445_ProjectReport.docx       raporun Word kaynağı
   YunusEmreEdizer_23040301042_AnomalyMiners_FET445_ProjectReport.pdf   proje raporu
   YunusEmreEdizer_23040301042_AnomalyMiners_FET445_Presentation.mp4    sunum videosu
+  YunusEmreEdizer_23040301042_AnomalyMiners_FET445_Presentation.pptx   sunum slaytları
   AnomalyMiners_FET445_ProjectOutline.pdf         proje önerisi
   requirements.txt
   README.md
