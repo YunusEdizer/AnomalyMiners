@@ -222,5 +222,6 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Veri seti: Kaggle'dan indirilir, depoya eklenmez (bkz. README)
-data/
+# Veri seti: beş ham CSV depodadır; işlenmiş çıktı (data/islenmis/) yeniden üretilir, depoya eklenmez
+data/*
+!data/PdM_*.csv

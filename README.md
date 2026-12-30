@@ -20,12 +20,12 @@ YouTube: https://youtu.be/Ml_0wx2SjPY (aynı video depo kökünde `YunusEmreEdiz
 
 Microsoft Azure Predictive Maintenance, Kaggle: https://www.kaggle.com/datasets/arnabbiswas1/microsoft-azure-predictive-maintenance
 
-Veri seti sentetiktir (gerçek makinelerden toplanmamıştır). Kaggle sayfasında lisans "Unknown" olarak görünür. Veri depoya eklenmemiştir (`data/` klasörü `.gitignore` içindedir).
+Veri seti sentetiktir (gerçek makinelerden toplanmamıştır). Kaggle sayfasında lisans "Unknown" olarak görünür. Kullanılan beş ham CSV dosyası depodaki `data/` klasöründedir; ayrıca indirmek gerekmez.
 
-Veriyi edinmek için:
+Veriyi kaynağından almak isterseniz:
 
 1. Yukarıdaki Kaggle sayfasından veri setini indirin.
-2. Aşağıdaki beş dosyayı depodaki `data/` klasörünün içine koyun:
+2. Aşağıdaki beş dosyayı depodaki `data/` klasörünün içine koyun (var olanların üzerine):
    - `PdM_telemetry.csv`
    - `PdM_errors.csv`
    - `PdM_maint.csv`
@@ -85,7 +85,7 @@ python -m pytest
 
 ```
 AnomalyMiners/
-  data/                      ham CSV dosyaları ve islenmis/ çıktısı (depoda yok)
+  data/                      beş ham CSV dosyası; islenmis/ çıktısı çalıştırınca üretilir (depoda yok)
   src/
     veri_hazirlama.py        veri yükleme ve makine-saat tablosu
     protokol.py              ortak bölme, ÇD katları, boru hattı ve değerlendirme
