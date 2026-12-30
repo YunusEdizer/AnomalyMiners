@@ -12,6 +12,10 @@ Hangi makineler önümüzdeki 24 saat içinde arıza yapacak? Sorunu, her makine
 - Hamza Hakverir - 23040301096
 - Neslihan Usta - 23040301048
 
+## Sunum videosu
+
+YouTube: https://youtu.be/Ml_0wx2SjPY (aynı video depo kökünde `YunusEmreEdizer_23040301042_AnomalyMiners_FET445_Presentation.mp4` adıyla bulunur).
+
 ## Veri seti
 
 Microsoft Azure Predictive Maintenance, Kaggle: https://www.kaggle.com/datasets/arnabbiswas1/microsoft-azure-predictive-maintenance
@@ -95,6 +99,7 @@ AnomalyMiners/
   rapor/
     AnomalyMiners_FET445_ProjectReport.docx       raporun Word kaynağı
   YunusEmreEdizer_23040301042_AnomalyMiners_FET445_ProjectReport.pdf   proje raporu
+  YunusEmreEdizer_23040301042_AnomalyMiners_FET445_Presentation.mp4    sunum videosu
   AnomalyMiners_FET445_ProjectOutline.pdf         proje önerisi
   requirements.txt
   README.md
